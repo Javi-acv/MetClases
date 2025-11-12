@@ -1,0 +1,837 @@
+﻿recclass,Impactos,zone_type
+Acapulcoite,22,Desierto
+Acapulcoite,20,Remoto
+Acapulcoite,2,Rural
+Acapulcoite,1,Urbano
+Acapulcoite/Lodranite,1,Desierto
+Acapulcoite/Lodranite,4,Remoto
+Achondrite-prim,6,Desierto
+Achondrite-ung,23,Desierto
+Achondrite-ung,3,Remoto
+Achondrite-ung,1,Rural
+Achondrite-ung,1,Urbano
+Angrite,12,Desierto
+Angrite,3,Remoto
+Angrite,1,Rural
+Angrite,1,Urbano
+Aubrite,10,Desierto
+Aubrite,39,Remoto
+Aubrite,2,Rural
+Aubrite,7,Urbano
+Aubrite-an,2,Desierto
+Aubrite-an,3,Remoto
+Aubrite-an,1,Rural
+Brachinite,13,Desierto
+Brachinite,4,Remoto
+C,7,Remoto
+C,1,Urbano
+C1/2-ung,1,Remoto
+C2,1,Remoto
+C2-ung,2,Desierto
+C2-ung,7,Remoto
+C2-ung,1,Rural
+C2-ung,2,Urbano
+C3/4-ung,1,Desierto
+C3-ung,8,Desierto
+C3-ung,3,Remoto
+C3-ung,1,Rural
+C4,2,Remoto
+C4/5,1,Remoto
+C4-ung,2,Desierto
+C4-ung,1,Rural
+C5/6-ung,1,Desierto
+C6,2,Remoto
+CB,1,Desierto
+CB,1,Remoto
+CBa,2,Desierto
+CBa,1,Remoto
+CBa,2,Rural
+CBb,1,Desierto
+CBb,4,Remoto
+CH/CBb,1,Rural
+CH3,10,Desierto
+CH3,10,Remoto
+Chondrite-fusion crust,4,Remoto
+Chondrite-ung,10,Desierto
+Chondrite-ung,3,Remoto
+CI1,2,Remoto
+CI1,1,Rural
+CI1,4,Urbano
+CK,2,Desierto
+CK3,10,Desierto
+CK3,1,Rural
+CK3.8,1,Desierto
+CK3/4,1,Desierto
+CK3-an,3,Desierto
+CK4,25,Desierto
+CK4,20,Remoto
+CK4,12,Rural
+CK4,1,Urbano
+CK4/5,9,Desierto
+CK4/5,2,Remoto
+CK4-an,2,Desierto
+CK5,14,Desierto
+CK5,61,Remoto
+CK5,4,Rural
+CK5/6,3,Desierto
+CK5/6,1,Remoto
+CK6,2,Desierto
+CK6,5,Remoto
+CM1,1,Desierto
+CM1,13,Remoto
+CM1,1,Rural
+CM1/2,6,Remoto
+CM2,12,Desierto
+CM2,294,Remoto
+CM2,3,Rural
+CM2,14,Urbano
+CM2-an,1,Desierto
+CM-an,2,Desierto
+CO3,82,Desierto
+CO3,53,Remoto
+CO3.0,1,Desierto
+CO3.0,2,Remoto
+CO3.0,1,Rural
+CO3.1,3,Desierto
+CO3.2,5,Desierto
+CO3.2,1,Remoto
+CO3.2,1,Urbano
+CO3.3,3,Desierto
+CO3.3,2,Remoto
+CO3.3,1,Urbano
+CO3.4,2,Desierto
+CO3.4,2,Remoto
+CO3.4,1,Urbano
+CO3.5,6,Desierto
+CO3.5,4,Remoto
+CO3.5,1,Urbano
+CO3.6,1,Desierto
+CO3.6,3,Remoto
+CO3.6,1,Urbano
+CO3.7,1,Urbano
+CO3.8,2,Desierto
+CR,3,Desierto
+CR,2,Remoto
+CR,2,Rural
+CR1,1,Remoto
+CR2,37,Desierto
+CR2,77,Remoto
+CR2,1,Urbano
+CR2-an,1,Desierto
+CR-an,1,Desierto
+CV2,1,Desierto
+CV3,75,Desierto
+CV3,52,Remoto
+CV3,9,Rural
+CV3,3,Urbano
+CV3-an,2,Desierto
+CV3-an,2,Remoto
+Diogenite,55,Desierto
+Diogenite,120,Remoto
+Diogenite,2,Rural
+Diogenite,6,Urbano
+Diogenite-an,1,Desierto
+Diogenite-an,1,Remoto
+Diogenite-olivine,2,Desierto
+Diogenite-olivine,1,Remoto
+Diogenite-pm,7,Desierto
+Diogenite-pm,1,Remoto
+Diogenite-pm,2,Urbano
+E,4,Desierto
+E,2,Remoto
+E3,1,Desierto
+E3,205,Remoto
+E3-an,6,Remoto
+E4,2,Desierto
+E4,2,Remoto
+E5,5,Remoto
+E5-an,1,Remoto
+E6,5,Desierto
+E6,2,Remoto
+E-an,5,Remoto
+EH,1,Desierto
+EH,1,Remoto
+EH3,53,Desierto
+EH3,53,Remoto
+EH3,2,Rural
+EH3,1,Urbano
+EH3/4-an,1,Rural
+EH4,1,Desierto
+EH4,13,Remoto
+EH4,2,Rural
+EH4,1,Urbano
+EH4/5,1,Desierto
+EH4/5,7,Remoto
+EH4/5,1,Rural
+EH5,4,Remoto
+EH5,1,Rural
+EH5,1,Urbano
+EH6,1,Remoto
+EH6-an,1,Remoto
+EH7,1,Remoto
+EH7-an,1,Desierto
+EH-imp melt,6,Remoto
+EL3,2,Desierto
+EL3,16,Remoto
+EL3/4,1,Desierto
+EL4,6,Desierto
+EL4,4,Remoto
+EL4/5,1,Desierto
+EL5,4,Desierto
+EL5,1,Remoto
+EL6,21,Desierto
+EL6,19,Remoto
+EL6,8,Rural
+EL6,4,Urbano
+EL6/7,1,Desierto
+EL6/7,1,Rural
+EL7,1,Desierto
+Enst achon,3,Desierto
+Enst achon-ung,2,Desierto
+Enst achon-ung,1,Rural
+Eucrite,117,Desierto
+Eucrite,20,Remoto
+Eucrite,2,Rural
+Eucrite,1,Urbano
+Eucrite-an,3,Desierto
+Eucrite-br,61,Remoto
+Eucrite-br,1,Urbano
+Eucrite-cm,11,Desierto
+Eucrite-cm,4,Remoto
+Eucrite-cm,2,Rural
+Eucrite-cm,4,Urbano
+Eucrite-Mg rich,4,Remoto
+Eucrite-mmict,39,Desierto
+Eucrite-mmict,19,Remoto
+Eucrite-mmict,12,Rural
+Eucrite-mmict,13,Urbano
+Eucrite-pmict,66,Desierto
+Eucrite-pmict,86,Remoto
+Eucrite-pmict,2,Rural
+Eucrite-pmict,5,Urbano
+Eucrite-unbr,29,Remoto
+Fusion crust,4,Remoto
+H,11,Desierto
+H,30,Remoto
+H,24,Rural
+H,9,Urbano
+H(?)4,1,Remoto
+H(5?),1,Desierto
+H(5?),1,Rural
+H(L)3,2,Desierto
+H(L)3-an,1,Desierto
+H/L~4,1,Desierto
+H/L3,6,Desierto
+H/L3.5,1,Desierto
+H/L3.6,1,Urbano
+H/L3.7,1,Desierto
+H/L3.9,1,Urbano
+H/L3-4,1,Desierto
+H/L4,5,Desierto
+H/L4,2,Remoto
+H/L4,3,Rural
+H/L4/5,1,Desierto
+H/L4-5,1,Desierto
+H/L5,3,Desierto
+H/L6,8,Desierto
+H/L6-melt rock,1,Desierto
+H?,1,Rural
+H?,1,Urbano
+H~4,16,Desierto
+H~4/5,2,Desierto
+H~5,94,Desierto
+H~5,13,Remoto
+H~6,21,Desierto
+H3,98,Desierto
+H3,178,Remoto
+H3,6,Rural
+H3,1,Urbano
+H3.0,3,Remoto
+H3.0-3.4,1,Desierto
+H3.1,2,Remoto
+H3.10,1,Rural
+H3.2,1,Desierto
+H3.2,1,Remoto
+H3.2-3.7,1,Remoto
+H3.2-6,1,Remoto
+H3.2-an,3,Remoto
+H3.3,7,Remoto
+H3.4,2,Desierto
+H3.4,11,Remoto
+H3.4,1,Rural
+H3.4,1,Urbano
+H3.4/3.5,1,Desierto
+H3.4-5,1,Desierto
+H3.5,4,Desierto
+H3.5,10,Remoto
+H3.5,2,Rural
+H3.5-4,1,Remoto
+H3.6,6,Desierto
+H3.6,28,Remoto
+H3.6,4,Rural
+H3.6-6,2,Desierto
+H3.7,17,Desierto
+H3.7,52,Remoto
+H3.7,5,Rural
+H3.7,1,Urbano
+H3.7/3.8,1,Desierto
+H3.7-5,2,Desierto
+H3.7-6,1,Remoto
+H3.8,31,Desierto
+H3.8,34,Remoto
+H3.8,6,Rural
+H3.8,1,Urbano
+H3.8/3.9,1,Desierto
+H3.8/4,2,Desierto
+H3.8-4,1,Desierto
+H3.8-5,1,Desierto
+H3.8-6,2,Desierto
+H3.8-an,2,Desierto
+H3.9,33,Desierto
+H3.9,8,Remoto
+H3.9,2,Rural
+H3.9/4,4,Desierto
+H3.9/4,1,Remoto
+H3.9-5,2,Desierto
+H3.9-6,3,Desierto
+H3.9-6,1,Remoto
+H3/4,14,Desierto
+H3/4,18,Remoto
+H3/4,1,Rural
+H3/4,2,Urbano
+H3-4,5,Desierto
+H3-4,3,Remoto
+H3-4,1,Rural
+H3-4,1,Urbano
+H3-5,28,Desierto
+H3-5,7,Remoto
+H3-5,1,Rural
+H3-5,3,Urbano
+H3-6,17,Desierto
+H3-6,18,Remoto
+H3-6,2,Rural
+H3-6,1,Urbano
+H3-an,1,Desierto
+H4,736,Desierto
+H4,2584,Remoto
+H4,211,Rural
+H4,39,Urbano
+H4(?),1,Remoto
+H4/5,125,Desierto
+H4/5,268,Remoto
+H4/5,14,Rural
+H4/5,4,Urbano
+H4/6,5,Desierto
+H4/6,1,Rural
+H4-5,38,Desierto
+H4-5,5,Remoto
+H4-5,1,Rural
+H4-5,1,Urbano
+H4-6,49,Desierto
+H4-6,11,Remoto
+H4-6,2,Rural
+H4-6,1,Urbano
+H4-an,1,Desierto
+H4-an,5,Remoto
+H4-an,2,Rural
+H4-an,1,Urbano
+H5,1431,Desierto
+H5,4382,Remoto
+H5,346,Rural
+H5,130,Urbano
+H5/6,150,Desierto
+H5/6,29,Remoto
+H5/6,2,Rural
+H5-6,39,Desierto
+H5-6,15,Remoto
+H5-6,4,Rural
+H5-6,2,Urbano
+H5-7,1,Urbano
+H5-an,1,Desierto
+H5-melt breccia,3,Desierto
+H6,791,Desierto
+H6,2347,Remoto
+H6,310,Rural
+H6,74,Urbano
+H6/7,2,Desierto
+H6-melt breccia,2,Desierto
+H7,6,Desierto
+H7,5,Remoto
+H-an,2,Desierto
+H-an,2,Remoto
+H-imp melt,1,Desierto
+H-imp melt,10,Remoto
+H-melt rock,2,Desierto
+H-melt rock,4,Remoto
+H-metal,3,Remoto
+H-metal,2,Rural
+Howardite,66,Desierto
+Howardite,94,Remoto
+Howardite,9,Rural
+Howardite,11,Urbano
+Impact melt breccia,1,Desierto
+Iron,17,Desierto
+Iron,10,Remoto
+Iron,54,Rural
+Iron,7,Urbano
+"Iron, IAB complex",12,Desierto
+"Iron, IAB complex",5,Remoto
+"Iron, IAB complex",27,Rural
+"Iron, IAB?",2,Desierto
+"Iron, IAB?",2,Rural
+"Iron, IAB-an",3,Rural
+"Iron, IAB-MG",8,Desierto
+"Iron, IAB-MG",10,Remoto
+"Iron, IAB-MG",56,Rural
+"Iron, IAB-sHH",1,Desierto
+"Iron, IAB-sHH",4,Rural
+"Iron, IAB-sHL",3,Desierto
+"Iron, IAB-sHL",5,Rural
+"Iron, IAB-sHL",2,Urbano
+"Iron, IAB-sLH",1,Desierto
+"Iron, IAB-sLH",1,Remoto
+"Iron, IAB-sLH",4,Rural
+"Iron, IAB-sLL",1,Desierto
+"Iron, IAB-sLL",3,Remoto
+"Iron, IAB-sLL",16,Rural
+"Iron, IAB-sLL",2,Urbano
+"Iron, IAB-sLM",2,Desierto
+"Iron, IAB-sLM",6,Rural
+"Iron, IAB-ung",8,Desierto
+"Iron, IAB-ung",7,Remoto
+"Iron, IAB-ung",26,Rural
+"Iron, IAB-ung",2,Urbano
+"Iron, IC",3,Desierto
+"Iron, IC",6,Rural
+"Iron, IC-an",1,Desierto
+"Iron, IC-an",1,Rural
+"Iron, IIAB",13,Desierto
+"Iron, IIAB",36,Remoto
+"Iron, IIAB",55,Rural
+"Iron, IIAB",6,Urbano
+"Iron, IIAB-an",1,Remoto
+"Iron, IIC",2,Desierto
+"Iron, IIC",5,Rural
+"Iron, IID",1,Desierto
+"Iron, IID",2,Remoto
+"Iron, IID",14,Rural
+"Iron, IID",2,Urbano
+"Iron, IID-an",1,Desierto
+"Iron, IIE",4,Desierto
+"Iron, IIE",7,Rural
+"Iron, IIE-an",2,Desierto
+"Iron, IIE-an",2,Remoto
+"Iron, IIE-an",2,Rural
+"Iron, IIE-an",1,Urbano
+"Iron, IIF",1,Desierto
+"Iron, IIF",4,Rural
+"Iron, IIF",1,Urbano
+"Iron, IIG",3,Desierto
+"Iron, IIG",3,Rural
+"Iron, IIIAB",51,Desierto
+"Iron, IIIAB",50,Remoto
+"Iron, IIIAB",167,Rural
+"Iron, IIIAB",7,Urbano
+"Iron, IIIAB?",2,Desierto
+"Iron, IIIAB?",2,Rural
+"Iron, IIIAB-an",2,Desierto
+"Iron, IIIAB-an",1,Urbano
+"Iron, IIIE",3,Desierto
+"Iron, IIIE",1,Remoto
+"Iron, IIIE",8,Rural
+"Iron, IIIE-an",1,Rural
+"Iron, IIIF",3,Desierto
+"Iron, IIIF",6,Rural
+"Iron, IVA",10,Desierto
+"Iron, IVA",7,Remoto
+"Iron, IVA",45,Rural
+"Iron, IVA",3,Urbano
+"Iron, IVA-an",1,Desierto
+"Iron, IVA-an",5,Rural
+"Iron, IVB",6,Desierto
+"Iron, IVB",1,Remoto
+"Iron, IVB",7,Rural
+"Iron, ungrouped",15,Desierto
+"Iron, ungrouped",25,Remoto
+"Iron, ungrouped",61,Rural
+"Iron, ungrouped",2,Urbano
+Iron?,1,Rural
+K,1,Remoto
+K3,1,Rural
+K3,1,Urbano
+L,7,Desierto
+L,10,Remoto
+L,19,Rural
+L,8,Urbano
+L(?)3,2,Remoto
+L(H)3,1,Desierto
+L(LL)~4,1,Desierto
+L(LL)3,4,Desierto
+L(LL)3.05,2,Remoto
+L(LL)3.5-3.7,1,Desierto
+L(LL)5,1,Desierto
+L(LL)6,1,Desierto
+L/LL,1,Remoto
+L/LL(?)3,1,Remoto
+L/LL~4,1,Desierto
+L/LL~5,2,Desierto
+L/LL~6,3,Desierto
+L/LL3,12,Desierto
+L/LL3,11,Remoto
+L/LL3.10,1,Desierto
+L/LL3.2,1,Desierto
+L/LL3.2,1,Remoto
+L/LL3.4,2,Desierto
+L/LL3.4,1,Remoto
+L/LL3.4,1,Rural
+L/LL3.5,1,Desierto
+L/LL3.6/3.7,1,Desierto
+L/LL3-5,1,Desierto
+L/LL3-6,1,Desierto
+L/LL4,10,Desierto
+L/LL4,2,Remoto
+L/LL4,1,Rural
+L/LL4,3,Urbano
+L/LL4/5,1,Rural
+L/LL4-6,1,Desierto
+L/LL5,6,Desierto
+L/LL5,2,Remoto
+L/LL5,3,Rural
+L/LL5,3,Urbano
+L/LL5/6,5,Desierto
+L/LL5-6,1,Desierto
+L/LL6,16,Desierto
+L/LL6,4,Urbano
+L/LL6-an,1,Urbano
+L/LL-melt rock,1,Desierto
+L~3,1,Desierto
+L~4,9,Desierto
+L~5,30,Desierto
+L~6,83,Desierto
+L3,66,Desierto
+L3,159,Remoto
+L3,2,Rural
+L3,3,Urbano
+L3.0,2,Remoto
+L3.0-3.7,1,Remoto
+L3.0-3.9,1,Remoto
+L3.05,2,Remoto
+L3.1,3,Desierto
+L3.1,9,Remoto
+L3.10,1,Remoto
+L3.2,3,Desierto
+L3.2,11,Remoto
+L3.2,1,Rural
+L3.2-3.5,1,Remoto
+L3.2-3.6,1,Remoto
+L3.3,4,Desierto
+L3.3,11,Remoto
+L3.3-3.5,1,Remoto
+L3.3-3.6,1,Remoto
+L3.3-3.7,1,Remoto
+L3.4,3,Desierto
+L3.4,45,Remoto
+L3.4,1,Rural
+L3.4-3.7,1,Remoto
+L3.5,6,Desierto
+L3.5,78,Remoto
+L3.5,1,Rural
+L3.5-3.7,1,Remoto
+L3.5-3.8,1,Remoto
+L3.5-3.9,1,Remoto
+L3.5-5,1,Rural
+L3.6,4,Desierto
+L3.6,39,Remoto
+L3.6,1,Rural
+L3.6,1,Urbano
+L3.6-4,1,Remoto
+L3.7,13,Desierto
+L3.7,26,Remoto
+L3.7,3,Rural
+L3.7,2,Urbano
+L3.7/3.8,1,Desierto
+L3.7-3.9,1,Remoto
+L3.7-4,1,Remoto
+L3.7-6,1,Desierto
+L3.8,35,Desierto
+L3.8,23,Remoto
+L3.8-5,2,Desierto
+L3.8-6,9,Desierto
+L3.8-an,1,Desierto
+L3.9,14,Desierto
+L3.9,9,Remoto
+L3.9/4,1,Desierto
+L3.9-5,1,Desierto
+L3.9-6,2,Desierto
+L3/4,8,Desierto
+L3/4,2,Remoto
+L3-4,3,Desierto
+L3-4,1,Urbano
+L3-5,12,Desierto
+L3-6,21,Desierto
+L3-6,4,Remoto
+L3-6,1,Rural
+L3-6,1,Urbano
+L3-7,1,Desierto
+L4,405,Desierto
+L4,605,Remoto
+L4,54,Rural
+L4,15,Urbano
+L4/5,43,Desierto
+L4/5,7,Remoto
+L4-5,22,Desierto
+L4-6,24,Desierto
+L4-6,3,Remoto
+L4-6,2,Rural
+L4-an,1,Remoto
+L4-melt rock,1,Desierto
+L5,676,Desierto
+L5,2957,Remoto
+L5,151,Rural
+L5,61,Urbano
+L5/6,80,Desierto
+L5/6,12,Remoto
+L5/6,4,Rural
+L5/6,1,Urbano
+L5-6,30,Desierto
+L5-6,2,Remoto
+L5-6,2,Urbano
+L5-7,1,Rural
+L6,1632,Desierto
+L6,4989,Remoto
+L6,294,Rural
+L6,197,Urbano
+L6/7,2,Desierto
+L6/7,4,Remoto
+L6/7,3,Rural
+L6-melt breccia,3,Desierto
+L6-melt rock,1,Desierto
+L7,3,Desierto
+L7,18,Remoto
+L-imp melt,15,Desierto
+L-imp melt,4,Remoto
+L-imp melt,1,Rural
+LL,3,Desierto
+LL,216,Remoto
+LL,1,Rural
+LL,2,Urbano
+LL(L)3,6,Desierto
+LL(L)3,1,Remoto
+LL~3,3,Desierto
+LL~4,1,Desierto
+LL~4/5,1,Desierto
+LL~5,8,Desierto
+LL~6,4,Desierto
+LL<3.5,1,Desierto
+LL3,32,Desierto
+LL3,53,Remoto
+LL3,3,Rural
+LL3.0,1,Desierto
+LL3.0,3,Remoto
+LL3.00,1,Urbano
+LL3.1,4,Desierto
+LL3.1,1,Remoto
+LL3.1,1,Rural
+LL3.10,3,Desierto
+LL3.1-3.5,1,Remoto
+LL3.15,2,Remoto
+LL3.15,1,Urbano
+LL3.2,4,Desierto
+LL3.2,4,Remoto
+LL3.2,1,Urbano
+LL3.3,4,Desierto
+LL3.3,7,Remoto
+LL3.3,1,Rural
+LL3.3,1,Urbano
+LL3.4,3,Desierto
+LL3.4,10,Remoto
+LL3.4,1,Rural
+LL3.4,3,Urbano
+LL3.5,8,Desierto
+LL3.5,8,Remoto
+LL3.5,1,Rural
+LL3.6,6,Desierto
+LL3.6,7,Remoto
+LL3.6,2,Urbano
+LL3.7,11,Desierto
+LL3.7,10,Remoto
+LL3.7,1,Rural
+LL3.7-6,1,Desierto
+LL3.8,9,Desierto
+LL3.8,7,Remoto
+LL3.8,1,Rural
+LL3.8-6,3,Desierto
+LL3.9,10,Desierto
+LL3.9,5,Remoto
+LL3.9,1,Urbano
+LL3.9/4,1,Desierto
+LL3/4,1,Desierto
+LL3-4,1,Desierto
+LL3-5,2,Desierto
+LL3-6,5,Desierto
+LL3-6,1,Urbano
+LL4,78,Desierto
+LL4,128,Remoto
+LL4,9,Rural
+LL4,4,Urbano
+LL4/5,3,Desierto
+LL4/6,1,Desierto
+LL4-5,8,Desierto
+LL4-6,21,Desierto
+LL4-6,6,Remoto
+LL4-6,1,Urbano
+LL5,130,Desierto
+LL5,2178,Remoto
+LL5,10,Rural
+LL5,15,Urbano
+LL5/6,10,Desierto
+LL5/6,36,Remoto
+LL5-6,36,Desierto
+LL5-7,1,Desierto
+LL6,277,Desierto
+LL6,919,Remoto
+LL6,26,Rural
+LL6,28,Urbano
+LL6(?),1,Remoto
+LL6/7,4,Desierto
+LL7,10,Desierto
+LL7,8,Remoto
+LL7,1,Urbano
+LL7(?),1,Remoto
+LL-melt rock,1,Desierto
+L-melt breccia,1,Desierto
+L-melt rock,8,Desierto
+L-melt rock,4,Remoto
+L-metal,5,Remoto
+Lodranite,12,Desierto
+Lodranite,10,Remoto
+Lodranite,1,Rural
+Lodranite-an,1,Remoto
+Lunar,40,Desierto
+Lunar (anorth),48,Desierto
+Lunar (anorth),13,Remoto
+Lunar (bas. breccia),2,Desierto
+Lunar (bas/anor),1,Desierto
+Lunar (bas/anor),1,Remoto
+Lunar (bas/gab brec),1,Desierto
+Lunar (basalt),6,Desierto
+Lunar (basalt),10,Remoto
+Lunar (feldsp. breccia),9,Desierto
+Lunar (feldsp. breccia),1,Remoto
+Lunar (gabbro),1,Desierto
+Lunar (gabbro),2,Remoto
+Lunar (norite),1,Desierto
+Martian,1,Desierto
+Martian (chassignite),1,Desierto
+Martian (chassignite),1,Urbano
+Martian (nakhlite),2,Desierto
+Martian (nakhlite),4,Remoto
+Martian (nakhlite),3,Rural
+Martian (OPX),1,Remoto
+Martian (shergottite),56,Desierto
+Martian (shergottite),8,Remoto
+Martian (shergottite),1,Rural
+Mesosiderite,72,Desierto
+Mesosiderite,39,Remoto
+Mesosiderite,2,Rural
+Mesosiderite,1,Urbano
+Mesosiderite?,1,Desierto
+Mesosiderite-A,1,Desierto
+Mesosiderite-A,1,Remoto
+Mesosiderite-A1,2,Desierto
+Mesosiderite-A1,2,Rural
+Mesosiderite-A1,2,Urbano
+Mesosiderite-A2,2,Desierto
+Mesosiderite-A2,1,Rural
+Mesosiderite-A3,2,Rural
+Mesosiderite-A3,1,Urbano
+Mesosiderite-A3/4,1,Urbano
+Mesosiderite-A4,1,Desierto
+Mesosiderite-A4,2,Rural
+Mesosiderite-an,5,Remoto
+Mesosiderite-an,1,Rural
+Mesosiderite-B,3,Desierto
+Mesosiderite-B,1,Remoto
+Mesosiderite-B1,1,Desierto
+Mesosiderite-B1,3,Remoto
+Mesosiderite-B2,2,Desierto
+Mesosiderite-B2,1,Urbano
+Mesosiderite-B4,3,Rural
+Mesosiderite-C,6,Desierto
+Mesosiderite-C,1,Rural
+Mesosiderite-C2,2,Desierto
+OC,3,Desierto
+OC,9,Remoto
+OC,43,Rural
+OC,20,Urbano
+OC3,8,Desierto
+Pallasite,2,Desierto
+Pallasite,22,Remoto
+Pallasite,5,Rural
+Pallasite,1,Urbano
+"Pallasite, PES",1,Desierto
+"Pallasite, PES",3,Rural
+"Pallasite, PMG",7,Desierto
+"Pallasite, PMG",5,Remoto
+"Pallasite, PMG",23,Rural
+"Pallasite, PMG",2,Urbano
+"Pallasite, PMG-an",2,Desierto
+"Pallasite, PMG-an",1,Remoto
+"Pallasite, PMG-an",7,Rural
+"Pallasite, PMG-an",1,Urbano
+"Pallasite, ungrouped",1,Desierto
+"Pallasite, ungrouped",1,Remoto
+"Pallasite, ungrouped",3,Rural
+Pallasite?,1,Rural
+R,1,Desierto
+R,2,Remoto
+R3,6,Desierto
+R3,6,Remoto
+R3.4,1,Desierto
+R3.5-6,1,Desierto
+R3.6,2,Desierto
+R3.6,1,Remoto
+R3.7,2,Desierto
+R3.8,6,Desierto
+R3.8,2,Remoto
+R3.8-5,1,Desierto
+R3.8-6,1,Desierto
+R3.8-6,2,Remoto
+R3.8-6,1,Rural
+R3.9,3,Desierto
+R3.9,1,Remoto
+R3/4,2,Desierto
+R3-4,1,Desierto
+R3-5,4,Desierto
+R3-6,7,Desierto
+R3-6,1,Rural
+R4,21,Desierto
+R4,11,Remoto
+R4/5,1,Desierto
+R5,13,Desierto
+R5,1,Remoto
+R6,1,Desierto
+R6,1,Remoto
+Relict H,1,Rural
+Relict iron,1,Desierto
+Relict OC,65,Rural
+Stone-uncl,4,Desierto
+Stone-uncl,3,Remoto
+Stone-uncl,11,Rural
+Stone-uncl,30,Urbano
+Stone-ung,1,Remoto
+Unknown,2,Desierto
+Unknown,2,Rural
+Unknown,1,Urbano
+Ureilite,136,Desierto
+Ureilite,94,Remoto
+Ureilite,3,Rural
+Ureilite,4,Urbano
+Ureilite-an,1,Desierto
+Ureilite-an,2,Remoto
+Ureilite-pmict,17,Desierto
+Ureilite-pmict,4,Remoto
+Winonaite,9,Desierto
+Winonaite,7,Remoto
+Winonaite,3,Rural
+Winonaite,1,Urbano
